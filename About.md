@@ -5,8 +5,8 @@ This extension offers integration between CiviCRM and Sage Intacct. It allows st
 ## Requirements
 
 After installing extension, you need to provide Sage Intacct company credentials at CiviCRM >> Administer >> System Settings >> CiviCRM Sage Intact Integration
-<img width="718" alt="screen shot 2018-10-16 at 5 15 09 pm" src="https://user-
-images.githubusercontent.com/3735621/47014230-44265680-d167-11e8-92a3-c68adc833a25.png">
+![Screenshot](https://user-images.githubusercontent.com/3735621/47014230-44265680-d167-11e8-92a3-c68adc833a25.png)
+
 For further details please check [here](https://developer.intacct.com/web-services/#requirements) These company credentials are later used for web-service authentication to interact with Intacct sandbox. 
 
 ## Usage
@@ -29,5 +29,9 @@ This extension post A/P entries to Intacct as one of the Financial Batch Export 
 1. Staff should first prepare a Financial Batch for export, which should only contain the financial entries related to grants. (Use [Grant Program](https://github.com/JMAConsulting/biz.jmaconsulting.grantprograms/wiki/About-Grant-Program) to create grant financial entries)
 2. Follow the 2-5 steps mentioned in above for G/L entries, and make sure to choose ```Sync to Sage Intacct A/P```
 export option before clicking 'Close and Export batch'. At the end the same type of activity would be created but with different attachment name as ```Financial_Transactions_APEntries_timestamp.txt```
+
+Please check the demo https://gfycat.com/gifs/detail/HelpfulCrispAmericanwigeon which present an example how to add Grant financial entries to a batch, and later that batch is used to create A/P entries in Sync intacct. You can verify the A/P entries created in Intacct by login to https://www.intacct.com/ia/acct/login.phtml?_ga=2.195872808.560903519.1539715399-535937962.1537438856 then navigate to Account Payable >> Vendors and then check the latest billing item.
+
+
 
 
