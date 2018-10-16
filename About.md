@@ -30,7 +30,7 @@ This extension post A/P entries to Intacct as one of the Financial Batch Export 
 2. Follow the 2-5 steps mentioned in above for G/L entries, and make sure to choose ```Sync to Sage Intacct A/P```
 export option before clicking 'Close and Export batch'. At the end the same type of activity would be created but with different attachment name as ```Financial_Transactions_APEntries_timestamp.txt```
 
-Please check the demo https://gfycat.com/gifs/detail/HelpfulCrispAmericanwigeon which present an example how to add Grant financial entries to a batch, and later that batch is used to create A/P entries in Sync intacct. You can verify the A/P entries created in Intacct by login to https://www.intacct.com/ia/acct/login.phtml?_ga=2.195872808.560903519.1539715399-535937962.1537438856 then navigate to Account Payable >> Vendors and then check the latest billing item.
+Please check the demo https://gfycat.com/gifs/detail/HelpfulCrispAmericanwigeon which present an example how to add Grant financial entries in a batch (using GrantProgram extension), and later that batch is used to create A/P entries in Sync intacct. You can verify the A/P entries created in Intacct by login to https://www.intacct.com/ia/acct/login.phtml?_ga=2.195872808.560903519.1539715399-535937962.1537438856 then navigate to Account Payable >> Vendors and then check the latest billing item.
 
 
 
