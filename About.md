@@ -4,10 +4,21 @@ This extension offers integration between CiviCRM and Sage Intacct. It allows st
 
 ## Requirements
 
-After installing extension, you need to provide Sage Intacct company credentials at CiviCRM >> Administer >> System Settings >> CiviCRM Sage Intact Integration
+After installing the extension, you need to configure a few items to work with Sage Intacct integration and these are:
+- Sage Intacct company credentials at CiviCRM >> Administer >> System Settings >> CiviCRM Sage Intact Integration
 ![Screenshot](https://user-images.githubusercontent.com/3735621/47014230-44265680-d167-11e8-92a3-c68adc833a25.png)
 
 For further details please check [here](https://developer.intacct.com/web-services/#requirements) These company credentials are later used for web-service authentication to interact with Intacct sandbox. 
+- Ensure that Civi FA (Financial Account) code exist in Intacct as G/L's account number. To check that, login to Sage Intacct sandbox and check the account list under:
+<img width="468" alt="screen shot 2018-11-08 at 11 14 13 am" src="https://user-images.githubusercontent.com/3735621/48180146-5ea7b600-e348-11e8-8bee-8ff817ecc9a1.png">
+
+Compare with the Civi FA account code at http://www.example.com/civicrm/admin/financial/financialAccount?reset=1
+In case, one or more FA account code is missing in Intacct, you can add them in Intact sandbox using API ```civicrm_api3('Intacct', 'syncfinancialaccount')``` OR you can change the FA code(s) in CiviCRM as per G/L account number(s).
+
+- Add four Intacct fields (Class, Department, Location and Project) to all Civi FAs. Navigate to CiviCRM >> Administer >> CiviContribution >> Financial Accounts >> Edit any FA and fill in the values for following four fields:
+<img width="746" alt="screen shot 2018-11-08 at 11 38 41 am" src="https://user-images.githubusercontent.com/3735621/48180853-471dfc80-e34b-11e8-98f1-9cf4f44587e1.png">
+
+_NOTE: In case these four fields are not filled in for FA then Class, Department and Project won't be added for G/L and A/P entries BUT as Location is a mandatory attribute, a default value 'Elim' is provided which might not exist in your Intacct sandbox and might lead to error._
 
 ## Usage
 
